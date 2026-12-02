@@ -1,0 +1,115 @@
+.cadastro-container,
+.login-container {
+    display: flex;
+    justify-content: center;
+    padding: 60px 5%;
+    background: linear-gradient(135deg, var(--primaria-suave), var(--bg) 60%);
+    min-height: calc(100vh - 160px);
+}
+
+.cadastro-conteudo,
+.login-conteudo {
+    width: 100%;
+    max-width: 460px;
+    align-self: flex-start;
+    padding: 36px 32px;
+    background: var(--card);
+    border: 1px solid var(--borda);
+    border-radius: 20px;
+    box-shadow: var(--sombra-forte);
+}
+
+.cadastro-titulo,
+.login-titulo {
+    margin-bottom: 26px;
+    text-align: center;
+}
+
+.cadastro-titulo h2,
+.login-titulo h2 {
+    margin-bottom: 6px;
+    font-size: 1.7rem;
+}
+
+.termos {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.termos input {
+    width: 18px;
+    height: 18px;
+    margin-top: 3px;
+    flex-shrink: 0;
+    accent-color: var(--primaria);
+}
+
+.termos label {
+    font-size: 0.85rem;
+    font-weight: 400;
+    color: var(--texto-suave);
+}
+
+.btn-cadastro-form {
+    width: 100%;
+    padding: 13px;
+    font-size: 1rem;
+}
+
+.login-link {
+    margin-top: 22px;
+    text-align: center;
+    font-size: 0.92rem;
+}
+
+.login-link a {
+    font-weight: 700;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+.campo-senha {
+    position: relative;
+}
+
+.campo-senha button {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: var(--primaria);
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.mensagem-erro,
+.mensagem-sucesso {
+    margin-bottom: 14px;
+    padding: 10px 14px;
+    border-radius: 10px;
+    font-size: 0.9rem;
+}
+
+.mensagem-erro {
+    background: rgba(229, 72, 77, 0.12);
+    color: var(--perigo);
+}
+
+.mensagem-sucesso {
+    background: rgba(34, 160, 107, 0.12);
+    color: var(--sucesso);
+}
+
+@media (max-width: 500px) {
+    .cadastro-conteudo,
+    .login-conteudo {
+        padding: 28px 20px;
+    }
+}
