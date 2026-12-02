@@ -1,0 +1,279 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Acompanhe sua rotina escolar pelo painel do StudyFlow.">
+
+    <title>Página inicial - StudyFlow</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+
+        <div class="logo">
+            <a href="dashboard.html">
+                <h1>StudyFlow</h1>
+            </a>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="dashboard.html">Início</a></li>
+                <li><a href="tarefas.html">Minhas tarefas</a></li>
+                <li><a href="calendario.html">Calendário</a></li>
+                <li><a href="cronometro.html">Cronômetro</a></li>
+            </ul>
+        </nav>
+
+        <div class="botoes-header">
+
+            <a href="configuracoes.html" class="btn-login">
+                Configurações
+            </a>
+
+            <a href="index.html" class="btn-cadastro">
+                Sair
+            </a>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <section class="dashboard-container">
+
+
+            <section class="boas-vindas">
+
+                <div>
+
+                    <h2>Olá, <span id="nomeUsuario">Estudante</span>!</h2>
+
+                    <p>
+                        Seja bem-vindo ao StudyFlow.
+                        Vamos organizar seus estudos hoje?
+                    </p>
+
+                </div>
+
+                <a href="tarefas.html" class="btn-principal">
+                    + Nova tarefa
+                </a>
+
+            </section>
+
+
+            <section class="resumo-dashboard">
+
+                <h2>Resumo da sua rotina</h2>
+
+                <div class="resumo-cards">
+
+                    <article class="resumo-card">
+
+                        <h3>Tarefas pendentes</h3>
+
+                        <span id="tarefasPendentes">0</span>
+
+                        <p>Atividades para realizar</p>
+
+                    </article>
+
+                    <article class="resumo-card">
+
+                        <h3>Tarefas concluídas</h3>
+
+                        <span id="tarefasConcluidas">0</span>
+
+                        <p>Atividades finalizadas</p>
+
+                    </article>
+
+                    <article class="resumo-card">
+
+                        <h3>Próximas provas</h3>
+
+                        <span id="proximasProvas">0</span>
+
+                        <p>Provas cadastradas</p>
+
+                    </article>
+
+                    <article class="resumo-card">
+
+                        <h3>Tempo de estudo</h3>
+
+                        <span id="tempoTotal">0 min</span>
+
+                        <p>Tempo total estudado</p>
+
+                    </article>
+
+
+                </div>
+
+            </section>
+
+            <section class="progresso-dashboard">
+
+                <h2>Seu progresso</h2>
+
+                <p>
+                    Acompanhe a quantidade de tarefas
+                    que você já conseguiu concluir.
+                </p>
+
+                <div class="progresso-info">
+
+                    <span>Atividades concluídas</span>
+
+                    <span id="porcentagemProgresso">0%</span>
+
+                </div>
+
+                <div class="barra-progresso">
+
+                    <div
+                        class="progresso-preenchido"
+                        id="barraProgresso">
+                    </div>
+
+                </div>
+
+            </section>
+
+            <section class="atividades-dashboard">
+
+                <div class="titulo-dashboard">
+
+                    <h2>Próximas atividades</h2>
+
+                    <a href="tarefas.html">
+                        Ver todas
+                    </a>
+
+                </div>
+
+
+                <div class="lista-atividades" id="listaAtividades">
+
+                    <p id="atividadesVazias">
+                        Você ainda não possui atividades cadastradas.
+                    </p>
+
+                </div>
+
+            </section>
+
+            <section class="eventos-dashboard">
+
+                <div class="titulo-dashboard">
+
+                    <h2>Próximos compromissos</h2>
+
+                    <a href="calendario.html">
+                        Ver calendário
+                    </a>
+
+                </div>
+
+
+                <div class="lista-eventos-dashboard" id="listaEventosDashboard">
+
+                    <p id="eventosVaziosDashboard">
+                        Nenhum compromisso próximo.
+                    </p>
+
+                </div>
+
+            </section>
+
+            <section class="acesso-rapido">
+
+                <h2>Acesso rápido</h2>
+
+                <div class="atalhos-dashboard">
+
+
+                    <a href="tarefas.html" class="atalho-card">
+
+                        <h3>Minhas tarefas</h3>
+
+                        <p>
+                            Organize suas atividades escolares.
+                        </p>
+
+                    </a>
+
+
+                    <a href="calendario.html" class="atalho-card">
+
+                        <h3>Calendário</h3>
+
+                        <p>
+                            Confira suas provas e compromissos.
+                        </p>
+
+                    </a>
+
+
+                    <a href="cronometro.html" class="atalho-card">
+
+                        <h3>Cronômetro</h3>
+
+                        <p>
+                            Controle seu tempo de estudo.
+                        </p>
+
+                    </a>
+
+
+                </div>
+
+            </section>
+
+            <section class="dica-dashboard">
+
+                <h2>Dica do dia</h2>
+
+                <p>
+                    Organize suas tarefas por prioridade.
+                    Começar pelas atividades mais importantes
+                    pode ajudar você a aproveitar melhor seu tempo.
+                </p>
+
+            </section>
+
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <div class="footer-conteudo">
+
+            <h2>StudyFlow</h2>
+
+            <p>
+                Organize seus estudos e transforme sua rotina.
+            </p>
+
+            <p class="copyright">
+                &copy; 2026 StudyFlow. Todos os direitos reservados.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

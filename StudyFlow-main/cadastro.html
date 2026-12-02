@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Crie sua conta no StudyFlow e organize sua rotina de estudos.">
+
+    <title>Criar conta - StudyFlow</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo">
+            <a href="index.html">
+                <h1>StudyFlow</h1>
+            </a>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="index.html#sobre">Sobre</a></li>
+                <li><a href="index.html#funcionalidades">Funcionalidades</a></li>
+            </ul>
+        </nav>
+
+        <div class="botoes-header">
+            <a href="login.html" class="btn-login">Entrar</a>
+        </div>
+
+    </header>
+
+    <main>
+
+        <section class="cadastro-container">
+
+            <div class="cadastro-conteudo">
+
+                <div class="cadastro-titulo">
+
+                    <h2>Crie sua conta!</h2>
+
+                    <p>
+                        Comece a organizar seus estudos
+                        e tenha mais controle sobre sua rotina.
+                    </p>
+
+                </div>
+
+                <form id="formCadastro">
+
+                    <div class="campo-formulario">
+
+                        <label for="nome">Nome completo</label>
+
+                        <input
+                            type="text"
+                            id="nome"
+                            name="nome"
+                            placeholder="Digite seu nome completo"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="campo-formulario">
+
+                        <label for="email">E-mail</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Digite seu e-mail"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="campo-formulario">
+
+                        <label for="usuario">Nome de usuário</label>
+
+                        <input
+                            type="text"
+                            id="usuario"
+                            name="usuario"
+                            placeholder="Escolha um nome de usuário"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="campo-formulario">
+
+                        <label for="senha">Senha</label>
+
+                        <input
+                            type="password"
+                            id="senha"
+                            name="senha"
+                            placeholder="Crie uma senha"
+                            minlength="6"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="campo-formulario">
+
+                        <label for="confirmarSenha">Confirmar senha</label>
+
+                        <input
+                            type="password"
+                            id="confirmarSenha"
+                            name="confirmarSenha"
+                            placeholder="Digite sua senha novamente"
+                            minlength="6"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="termos">
+
+                        <input
+                            type="checkbox"
+                            id="aceitarTermos"
+                            name="aceitarTermos"
+                            required
+                        >
+
+                        <label for="aceitarTermos">
+                            Li e aceito os termos de uso e a política
+                            de privacidade.
+                        </label>
+
+                    </div>
+
+
+                    <button type="submit" class="btn-cadastro-form">
+                        Criar minha conta
+                    </button>
+
+                </form>
+
+
+                <div class="login-link">
+
+                    <p>
+                        Já possui uma conta?
+                        <a href="login.html">Faça login</a>
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <div class="footer-conteudo">
+
+            <h2>StudyFlow</h2>
+
+            <p>
+                Organize seus estudos e transforme sua rotina.
+            </p>
+
+            <p class="copyright">
+                &copy; 2026 StudyFlow. Todos os direitos reservados.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

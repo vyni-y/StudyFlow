@@ -1,0 +1,589 @@
+.dashboard-container,
+.tarefas-container,
+.calendario-container,
+.cronometro-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 5% 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.tarefas-container .titulo-secao,
+.calendario-container .titulo-secao,
+.cronometro-container .titulo-secao {
+    margin: 0 auto;
+}
+
+.progresso-dashboard,
+.atividades-dashboard,
+.eventos-dashboard,
+.adicionar-tarefa,
+.lista-tarefas,
+.calendario-card,
+.adicionar-evento,
+.proximos-eventos,
+.feriados-container,
+.estatisticas-cronometro,
+.historico-cronometro {
+    padding: 26px;
+    background: var(--card);
+    border: 1px solid var(--borda);
+    border-radius: var(--raio);
+    box-shadow: var(--sombra);
+    transition: background 0.3s;
+}
+
+.resumo-dashboard h2,
+.acesso-rapido h2,
+.progresso-dashboard h2,
+.adicionar-tarefa h2,
+.adicionar-evento h2,
+.proximos-eventos h2,
+.feriados-container h2,
+.estatisticas-cronometro h2,
+.historico-cronometro h2 {
+    margin-bottom: 6px;
+    font-size: 1.3rem;
+}
+
+.resumo-dashboard h2,
+.acesso-rapido h2 {
+    margin-bottom: 16px;
+}
+
+.adicionar-tarefa > p,
+.adicionar-evento > p,
+.proximos-eventos > p,
+.feriados-container > p,
+.historico-cronometro > p {
+    margin-bottom: 20px;
+}
+
+.boas-vindas {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 18px;
+    padding: 32px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, var(--primaria), #8b5cf6);
+}
+
+.boas-vindas h2 {
+    font-size: 1.8rem;
+    color: #fff;
+}
+
+.boas-vindas p {
+    color: rgba(255, 255, 255, 0.88);
+}
+
+.boas-vindas .btn-principal {
+    background: #fff;
+    border-color: #fff;
+    color: var(--primaria);
+}
+
+.boas-vindas .btn-principal:hover {
+    background: #f1f1ff;
+    color: var(--primaria-escura);
+}
+
+.progresso-info {
+    display: flex;
+    justify-content: space-between;
+    margin: 18px 0 8px;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.barra-progresso {
+    height: 14px;
+    background: var(--primaria-suave);
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.progresso-preenchido {
+    height: 100%;
+    width: 0;
+    border-radius: 999px;
+    background: linear-gradient(90deg, var(--primaria), #8b5cf6);
+    transition: width 0.8s ease;
+}
+
+.atalhos-dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.atalho-card {
+    display: block;
+    padding: 24px;
+    background: var(--card);
+    border: 1px solid var(--borda);
+    border-radius: var(--raio);
+    box-shadow: var(--sombra);
+    transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+}
+
+.atalho-card h3 {
+    margin-bottom: 4px;
+    color: var(--primaria);
+}
+
+.atalho-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--sombra-forte);
+    border-color: var(--primaria);
+}
+
+.lista-atividades,
+.lista-eventos-dashboard,
+.tarefas-lista,
+.lista-eventos,
+.lista-feriados,
+.historico-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.lista-atividades > div,
+.lista-atividades > article,
+.lista-atividades > li,
+.lista-eventos-dashboard > div,
+.lista-eventos-dashboard > article,
+.lista-eventos-dashboard > li,
+.tarefas-lista > div,
+.tarefas-lista > article,
+.tarefas-lista > li,
+.lista-eventos > div,
+.lista-eventos > article,
+.lista-eventos > li,
+.lista-feriados > div,
+.lista-feriados > article,
+.lista-feriados > li,
+.historico-lista > div,
+.historico-lista > article,
+.historico-lista > li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 14px 16px;
+    background: var(--bg);
+    border: 1px solid var(--borda);
+    border-left: 5px solid var(--primaria);
+    border-radius: 10px;
+    animation: entrar 0.35s ease both;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.lista-atividades > *:hover,
+.tarefas-lista > *:hover,
+.lista-eventos > *:hover,
+.lista-eventos-dashboard > *:hover {
+    transform: translateX(4px);
+    box-shadow: var(--sombra);
+}
+
+.lista-atividades h3,
+.tarefas-lista h3,
+.lista-eventos h3 {
+    font-size: 1rem;
+    color: var(--texto);
+}
+
+.lista-atividades p,
+.tarefas-lista p,
+.lista-eventos p {
+    font-size: 0.85rem;
+}
+
+.tarefas-lista .concluida {
+    opacity: 0.6;
+    border-left-color: var(--sucesso);
+}
+
+.tarefas-lista .concluida h3 {
+    text-decoration: line-through;
+}
+
+.prioridade-alta  { border-left-color: var(--perigo) !important; }
+.prioridade-media { border-left-color: var(--alerta) !important; }
+.prioridade-baixa { border-left-color: var(--sucesso) !important; }
+
+.lista-eventos .prova,
+.lista-eventos-dashboard .prova    { border-left-color: var(--perigo); }
+.lista-eventos .trabalho,
+.lista-eventos-dashboard .trabalho { border-left-color: var(--alerta); }
+.lista-feriados > * { border-left-color: var(--sucesso); }
+
+.tarefas-lista button,
+.lista-eventos button {
+    padding: 6px 12px;
+    background: var(--primaria-suave);
+    color: var(--primaria);
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.tarefas-lista button:hover,
+.lista-eventos button:hover {
+    background: var(--primaria);
+    color: #fff;
+}
+
+.tarefas-lista .btn-excluir:hover,
+.lista-eventos .btn-excluir:hover {
+    background: var(--perigo);
+}
+
+#formTarefa,
+#formEvento {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 18px;
+}
+
+#formTarefa .campo-formulario:first-child,
+#formTarefa .campo-formulario:has(textarea),
+#formEvento .campo-formulario:first-child,
+#formEvento .campo-formulario:has(textarea),
+#formTarefa button,
+#formEvento button {
+    grid-column: 1 / -1;
+}
+
+#formTarefa button,
+#formEvento button {
+    justify-self: start;
+}
+
+.filtros-tarefas {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 18px;
+}
+
+.filtros-tarefas button {
+    padding: 8px 18px;
+    background: transparent;
+    color: var(--texto-suave);
+    border: 1.5px solid var(--borda);
+    border-radius: 999px;
+    font-family: inherit;
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.filtros-tarefas button:hover {
+    border-color: var(--primaria);
+    color: var(--primaria);
+}
+
+.filtros-tarefas .filtro-ativo {
+    background: var(--primaria);
+    border-color: var(--primaria);
+    color: #fff;
+}
+
+.campo-pesquisa {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 18px;
+}
+
+.calendario-cabecalho {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+}
+
+.calendario-cabecalho h2 {
+    font-size: 1.4rem;
+    text-transform: capitalize;
+}
+
+.calendario-cabecalho button {
+    width: 40px;
+    height: 40px;
+    background: var(--primaria-suave);
+    color: var(--primaria);
+    border: none;
+    border-radius: 50%;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s, transform 0.2s;
+}
+
+.calendario-cabecalho button:hover {
+    background: var(--primaria);
+    color: #fff;
+    transform: scale(1.1);
+}
+
+.calendario-dias-semana,
+.calendario-dias {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 6px;
+}
+
+.calendario-dias-semana {
+    margin-bottom: 8px;
+    text-align: center;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--texto-suave);
+}
+
+.calendario-dias > * {
+    min-height: 70px;
+    padding: 8px;
+    background: var(--bg);
+    color: var(--texto);
+    border: 1px solid var(--borda);
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+    transition: transform 0.15s, border-color 0.2s, background 0.2s;
+}
+
+.calendario-dias > *:hover {
+    transform: translateY(-2px);
+    border-color: var(--primaria);
+}
+
+.calendario-dias .vazio {
+    background: transparent;
+    border-color: transparent;
+    cursor: default;
+    pointer-events: none;
+}
+
+.calendario-dias .hoje {
+    background: var(--primaria);
+    border-color: var(--primaria);
+    color: #fff;
+}
+
+.calendario-dias .prova    { background: rgba(229, 72, 77, 0.16); border-color: var(--perigo); }
+.calendario-dias .trabalho { background: rgba(242, 163, 15, 0.18); border-color: var(--alerta); }
+.calendario-dias .feriado  { background: rgba(34, 160, 107, 0.16); border-color: var(--sucesso); }
+
+.calendario-legenda {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid var(--borda);
+}
+
+.legenda-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.legenda-item p {
+    font-size: 0.88rem;
+}
+
+.legenda-item span {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+}
+
+.cor-prova    { background: var(--perigo); }
+.cor-trabalho { background: var(--alerta); }
+.cor-feriado  { background: var(--sucesso); }
+
+.cronometro-card {
+    max-width: 520px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 36px 28px;
+    text-align: center;
+    background: var(--card);
+    border: 1px solid var(--borda);
+    border-radius: 24px;
+    box-shadow: var(--sombra-forte);
+}
+
+.cronometro-modos {
+    display: inline-flex;
+    gap: 4px;
+    padding: 5px;
+    background: var(--primaria-suave);
+    border-radius: 999px;
+}
+
+.cronometro-modos button {
+    padding: 9px 20px;
+    background: transparent;
+    color: var(--texto-suave);
+    border: none;
+    border-radius: 999px;
+    font-family: inherit;
+    font-weight: 600;
+    font-size: 0.92rem;
+    cursor: pointer;
+    transition: all 0.25s;
+}
+
+.cronometro-modos .modo-ativo {
+    background: var(--primaria);
+    color: #fff;
+    box-shadow: var(--sombra);
+}
+
+.cronometro-display {
+    margin: 30px 0;
+}
+
+.cronometro-display #tempo {
+    display: block;
+    font-size: clamp(3.8rem, 14vw, 5.5rem);
+    font-weight: 800;
+    letter-spacing: 2px;
+    line-height: 1;
+    color: var(--primaria);
+    font-variant-numeric: tabular-nums;
+}
+
+.cronometro-display p {
+    margin-top: 12px;
+}
+
+.cronometro-botoes {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.cronometro-botoes button {
+    padding: 12px 26px;
+    background: transparent;
+    color: var(--primaria);
+    border: 2px solid var(--primaria);
+    border-radius: 999px;
+    font-family: inherit;
+    font-weight: 700;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.2s, color 0.2s, box-shadow 0.2s;
+}
+
+.cronometro-botoes button:hover {
+    background: var(--primaria-suave);
+    transform: translateY(-2px);
+}
+
+.cronometro-botoes #btnIniciar {
+    background: var(--primaria);
+    color: #fff;
+}
+
+.cronometro-botoes #btnIniciar:hover {
+    background: var(--primaria-escura);
+    box-shadow: var(--sombra-forte);
+}
+
+.cronometro-card.descanso #tempo {
+    color: var(--sucesso);
+}
+
+.estatisticas-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.estatistica-card {
+    padding: 20px;
+    background: var(--bg);
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+    transition: transform 0.25s;
+}
+
+.estatistica-card:hover {
+    transform: translateY(-4px);
+}
+
+.estatistica-card h3 {
+    font-size: 0.92rem;
+    color: var(--texto-suave);
+}
+
+.estatistica-card span {
+    display: block;
+    margin: 4px 0;
+    font-size: 1.9rem;
+    font-weight: 800;
+    color: var(--primaria);
+}
+
+.estatistica-card p {
+    font-size: 0.82rem;
+}
+
+@media (max-width: 700px) {
+    #formTarefa,
+    #formEvento {
+        grid-template-columns: 1fr;
+    }
+
+    .boas-vindas {
+        padding: 24px;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .calendario-dias,
+    .calendario-dias-semana {
+        gap: 3px;
+    }
+
+    .calendario-dias > * {
+        min-height: 52px;
+        padding: 5px;
+        font-size: 0.8rem;
+    }
+
+    .adicionar-tarefa,
+    .lista-tarefas,
+    .calendario-card,
+    .adicionar-evento,
+    .proximos-eventos,
+    .feriados-container,
+    .estatisticas-cronometro,
+    .historico-cronometro {
+        padding: 18px;
+    }
+}

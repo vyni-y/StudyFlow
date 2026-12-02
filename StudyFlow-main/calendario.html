@@ -1,0 +1,268 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Organize suas provas, trabalhos e compromissos com o calendário StudyFlow.">
+
+    <title>Calendário - StudyFlow</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo">
+            <a href="index.html">
+                <h1>StudyFlow</h1>
+            </a>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="dashboard.html">Início</a></li>
+                <li><a href="tarefas.html">Minhas tarefas</a></li>
+                <li><a href="calendario.html">Calendário</a></li>
+                <li><a href="cronometro.html">Cronômetro</a></li>
+            </ul>
+        </nav>
+
+        <div class="botoes-header">
+            <a href="index.html" class="btn-login">Sair</a>
+        </div>
+
+    </header>
+
+    <main>
+
+        <section class="calendario-container">
+
+            <!-- TÍTULO -->
+            <div class="titulo-secao">
+
+                <h2>Calendário escolar</h2>
+
+                <p>
+                    Organize suas provas, trabalhos e
+                    compromissos importantes.
+                </p>
+
+            </div>
+
+            <section class="calendario-card">
+
+                <div class="calendario-cabecalho">
+
+                    <button type="button" id="mesAnterior">
+                        &lt;
+                    </button>
+
+                    <h2 id="mesAno">Dezembro 2026</h2>
+
+                    <button type="button" id="proximoMes">
+                        &gt;
+                    </button>
+
+                </div>
+
+                <div class="calendario-dias-semana">
+
+                    <span>Dom</span>
+                    <span>Seg</span>
+                    <span>Ter</span>
+                    <span>Qua</span>
+                    <span>Qui</span>
+                    <span>Sex</span>
+                    <span>Sáb</span>
+
+                </div>
+
+
+                <div class="calendario-dias" id="calendarioDias">
+
+                </div>
+
+
+                <div class="calendario-legenda">
+
+                    <div class="legenda-item">
+                        <span class="cor-prova"></span>
+                        <p>Provas</p>
+                    </div>
+
+                    <div class="legenda-item">
+                        <span class="cor-trabalho"></span>
+                        <p>Trabalhos</p>
+                    </div>
+
+                    <div class="legenda-item">
+                        <span class="cor-feriado"></span>
+                        <p>Feriados</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <section class="adicionar-evento">
+
+                <h2>Adicionar compromisso</h2>
+
+                <p>
+                    Cadastre uma prova, trabalho ou
+                    outro compromisso escolar.
+                </p>
+
+
+                <form id="formEvento">
+
+                    <div class="campo-formulario">
+
+                        <label for="tituloEvento">
+                            Nome do compromisso
+                        </label>
+
+                        <input
+                            type="text"
+                            id="tituloEvento"
+                            name="tituloEvento"
+                            placeholder="Ex: Prova de matemática"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="campo-formulario">
+
+                        <label for="tipoEvento">
+                            Tipo de compromisso
+                        </label>
+
+                        <select id="tipoEvento" name="tipoEvento" required>
+
+                            <option value="">
+                                Selecione uma opção
+                            </option>
+
+                            <option value="prova">Prova</option>
+
+                            <option value="trabalho">Trabalho</option>
+
+                            <option value="outro">Outro</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="campo-formulario">
+
+                        <label for="dataEvento">
+                            Data do compromisso
+                        </label>
+
+                        <input
+                            type="date"
+                            id="dataEvento"
+                            name="dataEvento"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="campo-formulario">
+
+                        <label for="descricaoEvento">
+                            Descrição
+                        </label>
+
+                        <textarea
+                            id="descricaoEvento"
+                            name="descricaoEvento"
+                            placeholder="Adicione detalhes sobre o compromisso..."
+                            rows="4"
+                        ></textarea>
+
+                    </div>
+
+
+                    <button type="submit" class="btn-principal">
+                        Adicionar compromisso
+                    </button>
+
+                </form>
+
+            </section>
+
+            <section class="proximos-eventos">
+
+                <h2>Próximos compromissos</h2>
+
+                <p>
+                    Confira os eventos cadastrados.
+                </p>
+
+
+                <div class="lista-eventos" id="listaEventos">
+
+                    <p id="eventosVazios">
+                        Nenhum compromisso cadastrado.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <section class="feriados-container">
+
+                <h2>Feriados nacionais</h2>
+
+                <p>
+                    Consulte os feriados nacionais para
+                    organizar melhor seu calendário escolar.
+                </p>
+
+                <div class="lista-feriados" id="listaFeriados">
+
+                    <p id="carregandoFeriados">
+                        Carregando feriados...
+                    </p>
+
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <div class="footer-conteudo">
+
+            <h2>StudyFlow</h2>
+
+            <p>
+                Organize seus estudos e transforme sua rotina.
+            </p>
+
+            <p class="copyright">
+                &copy; 2026 StudyFlow. Todos os direitos reservados.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
