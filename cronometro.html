@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Controle seu tempo de estudo com o cronômetro StudyFlow.">
+
+    <title>Cronômetro - StudyFlow</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+
+        <div class="logo">
+            <a href="index.html">
+                <h1>StudyFlow</h1>
+            </a>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="dashboard.html">Início</a></li>
+                <li><a href="tarefas.html">Minhas tarefas</a></li>
+                <li><a href="calendario.html">Calendário</a></li>
+                <li><a href="cronometro.html">Cronômetro</a></li>
+            </ul>
+        </nav>
+
+        <div class="botoes-header">
+            <a href="index.html" class="btn-login">Sair</a>
+        </div>
+
+    </header>
+
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+
+        <section class="cronometro-container">
+
+            <!-- TÍTULO -->
+            <div class="titulo-secao">
+
+                <h2>Hora de focar!</h2>
+
+                <p>
+                    Organize seu tempo e mantenha o foco
+                    durante seus estudos.
+                </p>
+
+            </div>
+
+
+            <!-- CRONÔMETRO -->
+            <div class="cronometro-card">
+
+                <div class="cronometro-modos">
+
+                    <button type="button" id="modoFoco" class="modo-ativo">
+                        Tempo de foco
+                    </button>
+
+                    <button type="button" id="modoDescanso">
+                        Descanso
+                    </button>
+
+                </div>
+
+
+                <div class="cronometro-display">
+
+                    <span id="tempo">25:00</span>
+
+                    <p id="mensagemCronometro">
+                        Concentre-se nos seus estudos!
+                    </p>
+
+                </div>
+
+
+                <!-- BOTÕES -->
+                <div class="cronometro-botoes">
+
+                    <button type="button" id="btnIniciar">
+                        Iniciar
+                    </button>
+
+                    <button type="button" id="btnPausar">
+                        Pausar
+                    </button>
+
+                    <button type="button" id="btnReiniciar">
+                        Reiniciar
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- ESTATÍSTICAS -->
+            <section class="estatisticas-cronometro">
+
+                <h2>Seu desempenho</h2>
+
+                <div class="estatisticas-cards">
+
+                    <article class="estatistica-card">
+
+                        <h3>Sessões concluídas</h3>
+
+                        <span id="sessoesConcluidas">0</span>
+
+                        <p>Períodos de foco finalizados</p>
+
+                    </article>
+
+
+                    <article class="estatistica-card">
+
+                        <h3>Tempo estudado</h3>
+
+                        <span id="tempoEstudado">0 min</span>
+
+                        <p>Tempo total de concentração</p>
+
+                    </article>
+
+
+                    <article class="estatistica-card">
+
+                        <h3>Meta diária</h3>
+
+                        <span id="metaDiaria">0%</span>
+
+                        <p>Progresso da meta de estudos</p>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- HISTÓRICO -->
+            <section class="historico-cronometro">
+
+                <h2>Histórico de estudos</h2>
+
+                <p>
+                    Acompanhe suas sessões de concentração.
+                </p>
+
+                <div class="historico-lista" id="historicoLista">
+
+                    <p id="historicoVazio">
+                        Você ainda não possui sessões concluídas.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- DICA DE ESTUDO -->
+            <section class="dica-estudo">
+
+                <h2>Dica para estudar melhor</h2>
+
+                <p>
+                    Evite distrações durante os períodos de foco.
+                    Deixe seu celular de lado e concentre-se
+                    em uma atividade por vez.
+                </p>
+
+            </section>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <div class="footer-conteudo">
+
+            <h2>StudyFlow</h2>
+
+            <p>
+                Organize seus estudos e transforme sua rotina.
+            </p>
+
+            <p class="copyright">
+                &copy; 2026 StudyFlow. Todos os direitos reservados.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

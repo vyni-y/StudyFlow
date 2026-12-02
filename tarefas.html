@@ -1,0 +1,366 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Organize e gerencie suas atividades escolares com o StudyFlow.">
+
+    <title>Minhas tarefas - StudyFlow</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+
+        <div class="logo">
+            <a href="dashboard.html">
+                <h1>StudyFlow</h1>
+            </a>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="dashboard.html">Início</a></li>
+                <li><a href="tarefas.html">Minhas tarefas</a></li>
+                <li><a href="calendario.html">Calendário</a></li>
+                <li><a href="cronometro.html">Cronômetro</a></li>
+            </ul>
+        </nav>
+
+        <div class="botoes-header">
+
+            <a href="configuracoes.html" class="btn-login">
+                Configurações
+            </a>
+
+            <a href="index.html" class="btn-cadastro">
+                Sair
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+
+        <section class="tarefas-container">
+
+
+            <!-- TÍTULO -->
+            <div class="titulo-secao">
+
+                <h2>Minhas tarefas</h2>
+
+                <p>
+                    Organize suas atividades e acompanhe
+                    seu progresso escolar.
+                </p>
+
+            </div>
+
+
+            <!-- RESUMO DAS TAREFAS -->
+            <section class="resumo-tarefas">
+
+                <div class="resumo-cards">
+
+
+                    <article class="resumo-card">
+
+                        <h3>Total de tarefas</h3>
+
+                        <span id="totalTarefas">0</span>
+
+                        <p>Atividades cadastradas</p>
+
+                    </article>
+
+
+                    <article class="resumo-card">
+
+                        <h3>Pendentes</h3>
+
+                        <span id="tarefasPendentes">0</span>
+
+                        <p>Atividades não concluídas</p>
+
+                    </article>
+
+
+                    <article class="resumo-card">
+
+                        <h3>Concluídas</h3>
+
+                        <span id="tarefasConcluidas">0</span>
+
+                        <p>Atividades finalizadas</p>
+
+                    </article>
+
+
+                </div>
+
+            </section>
+
+
+            <!-- FORMULÁRIO DE CADASTRO -->
+            <section class="adicionar-tarefa">
+
+                <h2>Adicionar nova tarefa</h2>
+
+                <p>
+                    Preencha as informações para cadastrar
+                    uma nova atividade.
+                </p>
+
+
+                <form id="formTarefa">
+
+
+                    <!-- NOME DA TAREFA -->
+                    <div class="campo-formulario">
+
+                        <label for="nomeTarefa">
+                            Nome da atividade
+                        </label>
+
+                        <input
+                            type="text"
+                            id="nomeTarefa"
+                            name="nomeTarefa"
+                            placeholder="Ex: Trabalho de matemática"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- MATÉRIA -->
+                    <div class="campo-formulario">
+
+                        <label for="materiaTarefa">
+                            Matéria
+                        </label>
+
+                        <select
+                            id="materiaTarefa"
+                            name="materiaTarefa"
+                            required
+                        >
+
+                            <option value="">
+                                Selecione uma matéria
+                            </option>
+
+                            <option value="Português">Português</option>
+
+                            <option value="Matemática">Matemática</option>
+
+                            <option value="História">História</option>
+
+                            <option value="Geografia">Geografia</option>
+
+                            <option value="Biologia">Biologia</option>
+
+                            <option value="Química">Química</option>
+
+                            <option value="Física">Física</option>
+
+                            <option value="Inglês">Inglês</option>
+
+                            <option value="Programação">Programação</option>
+
+                            <option value="Outras">Outras</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- DATA DE ENTREGA -->
+                    <div class="campo-formulario">
+
+                        <label for="dataEntrega">
+                            Data de entrega
+                        </label>
+
+                        <input
+                            type="date"
+                            id="dataEntrega"
+                            name="dataEntrega"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- PRIORIDADE -->
+                    <div class="campo-formulario">
+
+                        <label for="prioridadeTarefa">
+                            Prioridade
+                        </label>
+
+                        <select
+                            id="prioridadeTarefa"
+                            name="prioridadeTarefa"
+                            required
+                        >
+
+                            <option value="">
+                                Selecione a prioridade
+                            </option>
+
+                            <option value="Baixa">Baixa</option>
+
+                            <option value="Média">Média</option>
+
+                            <option value="Alta">Alta</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- DESCRIÇÃO -->
+                    <div class="campo-formulario">
+
+                        <label for="descricaoTarefa">
+                            Descrição da atividade
+                        </label>
+
+                        <textarea
+                            id="descricaoTarefa"
+                            name="descricaoTarefa"
+                            rows="4"
+                            placeholder="Adicione detalhes sobre a atividade..."
+                        ></textarea>
+
+                    </div>
+
+
+                    <!-- BOTÃO -->
+                    <button type="submit" class="btn-principal" id="btnSalvarTarefa">
+                        Adicionar tarefa
+                    </button>
+
+                </form>
+
+            </section>
+
+
+            <!-- LISTA DE TAREFAS -->
+            <section class="lista-tarefas">
+
+                <div class="titulo-dashboard">
+
+                    <h2>Minhas atividades</h2>
+
+                </div>
+
+
+                <!-- FILTROS -->
+                <div class="filtros-tarefas">
+
+                    <button
+                        type="button"
+                        class="filtro-ativo"
+                        data-filtro="todas"
+                    >
+                        Todas
+                    </button>
+
+                    <button
+                        type="button"
+                        data-filtro="pendentes"
+                    >
+                        Pendentes
+                    </button>
+
+                    <button
+                        type="button"
+                        data-filtro="concluidas"
+                    >
+                        Concluídas
+                    </button>
+
+                </div>
+
+
+                <!-- PESQUISA -->
+                <div class="campo-pesquisa">
+
+                    <label for="pesquisarTarefa">
+                        Pesquisar tarefa
+                    </label>
+
+                    <input
+                        type="search"
+                        id="pesquisarTarefa"
+                        placeholder="Digite o nome da atividade..."
+                    >
+
+                </div>
+
+
+                <!-- TAREFAS CADASTRADAS -->
+                <div class="tarefas-lista" id="tarefasLista">
+
+                    <p id="tarefasVazias">
+                        Você ainda não possui tarefas cadastradas.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- DICA -->
+            <section class="dica-dashboard">
+
+                <h2>Dica de organização</h2>
+
+                <p>
+                    Comece pelas tarefas com prioridade alta
+                    e pelos prazos mais próximos.
+                    Assim, você evita acumular atividades.
+                </p>
+
+            </section>
+
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <div class="footer-conteudo">
+
+            <h2>StudyFlow</h2>
+
+            <p>
+                Organize seus estudos e transforme sua rotina.
+            </p>
+
+            <p class="copyright">
+                &copy; 2026 StudyFlow. Todos os direitos reservados.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
